@@ -53,7 +53,7 @@ export function t(lang: Lang) {
     },
     rules: {
       title: isAr ? 'القوانين' : 'Server Rules',
-      body: isAr ? '.يجب الاطلاع على القوانين لضمان تجربة ممتعة وعادلة للجميع والاحترام بين اللاعبين ' : 'Please review the rules to keep things fair and fun for everyone.',
+      body: isAr ? 'يجب الاطلاع على القوانين لضمان تجربة ممتعة وعادلة للجميع والاحترام بين اللاعبين.' : 'Please review the rules to keep things fair and fun for everyone.',
     },
     jobs: {
       title: isAr ? 'تقديم الوظائف' : 'Join the Team',
